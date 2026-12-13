@@ -309,7 +309,7 @@ export default function Portfolio() {
                   <img src="https://raw.githubusercontent.com/itsayushacharya/Evokebyayush/refs/heads/main/wordpress-themes.png" alt="WordPress themes preview" loading="lazy" width="300" height="169" />
                 </div>
                 <span className="tag">WordPress Theme</span>
-                <h3>WordPress Themes By Ayush</h3>
+                <h3>WordPress Themes- Ayush</h3>
                 <p>Clean, SEO-ready, and lightweight WordPress themes engineered specifically for digital publications, content creators, and educational institutions.</p>
                 <a href="https://ayushacharya.info.np/projects/wordpress-themes/" target="_blank" rel="noopener noreferrer" className="btn-link">
                   View Themes <i className="fas fa-arrow-right" aria-hidden="true" />
